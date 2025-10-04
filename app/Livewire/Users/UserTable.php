@@ -5,13 +5,12 @@ namespace App\Livewire\Users;
 use Livewire\Component;
 use App\Models\User;
 
-class UTable extends Component
+class UserTable extends Component
 {
     public $users;
 
     public function mount() {
         $this->users = User::limit(20)->get();
-        // You can pass $users to the view if needed
     }
     public function render()
     {
